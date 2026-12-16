@@ -2,20 +2,15 @@
 <html lang="no">
 <head>
   <meta charset="UTF-8">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self' https://formspree.io; upgrade-insecure-requests">
+  <script src="/consent.js"></script>
+
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>Taksameter | OnTaxi</title>
 
-  <!-- Google Tag Manager -->
-  <script>
-  (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-  })(window,document,'script','dataLayer','GTM-KFRQP29F');
-  </script>
-  <!-- End Google Tag Manager -->
-
+  
   <!-- SEO -->
   <meta name="description" content="Komplett taksameterløsning for drosje fra OnTaxi. Halda M2 Touch, skriver, betalingsterminal, rapportering og montering inkludert.">
   <meta name="keywords" content="taksameter, taxi taksameter, Halda M2 Touch, drosje taksameter, OnTaxi, taksametermontering">
@@ -32,7 +27,6 @@
 
   <!-- Favicons -->
   <link rel="icon" href="/favicon.ico" sizes="any">
-  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
   <link rel="icon" type="image/png" sizes="192x192" href="/web-app-manifest-192x192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
@@ -83,13 +77,7 @@
 
 <body class="bg-gray-50 font-sans text-gray-900">
 
-  <!-- Google Tag Manager (noscript) -->
-  <noscript>
-    <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KFRQP29F"
-      height="0" width="0" style="display:none;visibility:hidden"></iframe>
-  </noscript>
-  <!-- End Google Tag Manager (noscript) -->
-
+  
   <!-- Navigasjon -->
   <nav class="bg-white shadow-sm fixed w-full z-30">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -678,11 +666,5 @@
     });
   </script>
 
-  <!-- Google Adsense -->
-  <script async
-    src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2609991072523085"
-    crossorigin="anonymous">
-  </script>
-
-</body>
+  </body>
 </html>
