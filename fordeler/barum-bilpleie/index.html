@@ -1,27 +1,12 @@
 <!DOCTYPE html>
 <html lang="no">
 <head>
-  <!-- Google Tag Manager -->
-  <script>
-    (function(w,d,s,l,i){
-      w[l]=w[l]||[];
-      w[l].push({
-        'gtm.start': new Date().getTime(),
-        event: 'gtm.js'
-      });
-
-      var f=d.getElementsByTagName(s)[0],
-          j=d.createElement(s),
-          dl=l!='dataLayer' ? '&l='+l : '';
-
-      j.async=true;
-      j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
-      f.parentNode.insertBefore(j,f);
-    })(window,document,'script','dataLayer','GTM-KFRQP29F');
-  </script>
-  <!-- End Google Tag Manager -->
-
+  
   <meta charset="UTF-8">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self' https://formspree.io; upgrade-insecure-requests">
+  <script src="/consent.js"></script>
+
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>Bærum Bilpleie | OnTaxi Fordeler</title>
@@ -71,7 +56,6 @@
 
   <!-- Favicons -->
   <link rel="icon" href="/favicon.ico" sizes="any">
-  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
   <link rel="icon" type="image/png" sizes="192x192" href="/web-app-manifest-192x192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
@@ -116,17 +100,7 @@
 
 <body class="bg-gray-50 font-sans flex flex-col min-h-screen">
 
-  <!-- Google Tag Manager (noscript) -->
-  <noscript>
-    <iframe
-      src="https://www.googletagmanager.com/ns.html?id=GTM-KFRQP29F"
-      height="0"
-      width="0"
-      style="display:none;visibility:hidden">
-    </iframe>
-  </noscript>
-  <!-- End Google Tag Manager (noscript) -->
-
+  
   <!-- ========================================================= -->
   <!-- NAVIGASJON -->
   <!-- ========================================================= -->
@@ -156,28 +130,28 @@
           </a>
 
           <a
-            href="/taksameter"
+            href="/taksameter/"
             class="text-gray-900 hover:text-primary transition"
           >
             Taksameter
           </a>
 
           <a
-            href="/priser"
+            href="/priser/"
             class="text-gray-900 hover:text-primary transition"
           >
             Priser
           </a>
 
           <a
-            href="/fordeler"
+            href="/fordeler/"
             class="text-primary font-semibold"
           >
             Fordeler
           </a>
 
           <a
-            href="/bli-partner"
+            href="/bli-partner/"
             class="text-gray-900 hover:text-primary transition"
           >
             Bli partner
@@ -189,7 +163,7 @@
         <div class="hidden md:flex items-center">
 
           <a
-            href="/kontakt"
+            href="/kontakt/"
             class="bg-accent text-white px-6 py-2 rounded-full hover:bg-red-700 transition mr-3"
           >
             Kontakt oss
@@ -238,28 +212,28 @@
         </a>
 
         <a
-          href="/taksameter"
+          href="/taksameter/"
           class="block px-4 py-3 text-gray-900 hover:text-primary transition"
         >
           Taksameter
         </a>
 
         <a
-          href="/priser"
+          href="/priser/"
           class="block px-4 py-3 text-gray-900 hover:text-primary transition"
         >
           Priser
         </a>
 
         <a
-          href="/fordeler"
+          href="/fordeler/"
           class="block px-4 py-3 text-primary font-semibold bg-gray-50"
         >
           Fordeler
         </a>
 
         <a
-          href="/bli-partner"
+          href="/bli-partner/"
           class="block px-4 py-3 text-gray-900 hover:text-primary transition"
         >
           Bli partner
@@ -281,7 +255,7 @@
         <div class="px-4 pt-3 pb-3">
 
           <a
-            href="/kontakt"
+            href="/kontakt/"
             class="block w-full text-center bg-accent text-white py-3 rounded-xl font-semibold shadow-md hover:bg-red-700 transition"
           >
             Kontakt oss
@@ -1150,28 +1124,28 @@
             </a>
 
             <a
-              href="/bli-partner"
+              href="/bli-partner/"
               class="hover:text-white transition"
             >
               Bli partner
             </a>
 
             <a
-              href="/taksameter"
+              href="/taksameter/"
               class="hover:text-white transition"
             >
               Taksameter
             </a>
 
             <a
-              href="/kontakt"
+              href="/kontakt/"
               class="hover:text-white transition"
             >
               Kontakt oss
             </a>
 
             <a
-              href="/priser"
+              href="/priser/"
               class="hover:text-white transition"
             >
               Priser
@@ -1187,7 +1161,7 @@
             </a>
 
             <a
-              href="/fordeler"
+              href="/fordeler/"
               class="hover:text-white transition"
             >
               Fordeler
@@ -1318,12 +1292,5 @@
     }
   </script>
 
-  <!-- Google AdSense -->
-  <script
-    async
-    src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2609991072523085"
-    crossorigin="anonymous">
-  </script>
-
-</body>
+  </body>
 </html>
